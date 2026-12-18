@@ -162,6 +162,3 @@ Built by **Team TeenTitans**.
 
 ---
 
-## 📄 License
-
-Add your license here (for example MIT).
